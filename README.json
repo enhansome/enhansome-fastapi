@@ -21,7 +21,7 @@
                 "open_issues": 78,
                 "owner": "fastapi-admin",
                 "repo": "fastapi-admin",
-                "stars": 3831,
+                "stars": 3829,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -50,7 +50,7 @@
                 "open_issues": 68,
                 "owner": "smithyhq",
                 "repo": "sqladmin",
-                "stars": 2862,
+                "stars": 2860,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -82,7 +82,7 @@
                 "open_issues": 77,
                 "owner": "amisadmin",
                 "repo": "fastapi-amis-admin",
-                "stars": 1571,
+                "stars": 1570,
                 "topics": [
                   "amis",
                   "django-admin",
@@ -109,10 +109,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-22T22:57:47Z",
-                "open_issues": 42,
+                "open_issues": 43,
                 "owner": "jowilf",
                 "repo": "starlette-admin",
-                "stars": 1071,
+                "stars": 1070,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -225,7 +225,7 @@
                 "open_issues": 12,
                 "owner": "fastapi-users",
                 "repo": "fastapi-users",
-                "stars": 6270,
+                "stars": 6269,
                 "topics": [
                   "async",
                   "asyncio",
@@ -337,7 +337,7 @@
                 "open_issues": 2,
                 "owner": "vibber-ai",
                 "repo": "fastapi-azure-auth",
-                "stars": 680,
+                "stars": 679,
                 "topics": [
                   "anyio",
                   "asgi",
@@ -638,7 +638,7 @@
                         "open_issues": 5,
                         "owner": "leosussan",
                         "repo": "fastapi-gino-arq-uvicorn",
-                        "stars": 549,
+                        "stars": 548,
                         "topics": [
                           "api",
                           "arq",
@@ -795,8 +795,8 @@
                     "id": 298082175,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T19:35:12Z",
-                    "open_issues": 18,
+                    "last_commit": "2026-11-28T08:14:26Z",
+                    "open_issues": 19,
                     "owner": "dialoguemd",
                     "repo": "fastapi-sqla",
                     "stars": 450,
@@ -997,7 +997,7 @@
                     "open_issues": 131,
                     "owner": "encode",
                     "repo": "databases",
-                    "stars": 3983,
+                    "stars": 3982,
                     "topics": [
                       "asyncio",
                       "mysql",
@@ -1084,7 +1084,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-09-06T21:43:49Z",
-                    "open_issues": 322,
+                    "open_issues": 321,
                     "owner": "MongoEngine",
                     "repo": "mongoengine",
                     "stars": 4344,
@@ -1113,7 +1113,7 @@
                     "id": 341677148,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-23T20:33:48Z",
+                    "last_commit": "2026-11-28T17:59:42Z",
                     "open_issues": 75,
                     "owner": "BeanieODM",
                     "repo": "beanie",
@@ -1326,7 +1326,7 @@
                 "open_issues": 47,
                 "owner": "koxudaxi",
                 "repo": "fastapi-code-generator",
-                "stars": 1408,
+                "stars": 1407,
                 "topics": [
                   "fastapi",
                   "generator",
@@ -1374,7 +1374,7 @@
                 "open_issues": 35,
                 "owner": "fastapi-mvc",
                 "repo": "fastapi-mvc",
-                "stars": 803,
+                "stars": 804,
                 "topics": [
                   "fastapi",
                   "fastapi-boilerplate",
@@ -1642,7 +1642,7 @@
                 "open_issues": 77,
                 "owner": "fastapiutils",
                 "repo": "fastapi-utils",
-                "stars": 2307,
+                "stars": 2305,
                 "topics": [
                   "fastapi"
                 ]
@@ -1693,7 +1693,7 @@
                 "open_issues": 112,
                 "owner": "long2ice",
                 "repo": "fastapi-cache",
-                "stars": 1864,
+                "stars": 1863,
                 "topics": [
                   "cache",
                   "fastapi",
@@ -1716,7 +1716,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T03:06:45Z",
-                "open_issues": 2,
+                "open_issues": 4,
                 "owner": "uriyyo",
                 "repo": "fastapi-pagination",
                 "stars": 1691,
@@ -1746,7 +1746,7 @@
                 "open_issues": 11,
                 "owner": "benavlabs",
                 "repo": "fastcrud",
-                "stars": 1601,
+                "stars": 1600,
                 "topics": [
                   "async",
                   "backend",
@@ -1800,10 +1800,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T14:29:37Z",
-                "open_issues": 730,
+                "open_issues": 743,
                 "owner": "open-telemetry",
                 "repo": "opentelemetry-python-contrib",
-                "stars": 1131,
+                "stars": 1132,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:05.072Z"
@@ -2220,7 +2220,7 @@
                 "id": 661287015,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:28:27Z",
+                "last_commit": "2026-11-28T05:25:20Z",
                 "open_issues": 1,
                 "owner": "apitally",
                 "repo": "apitally-py",
@@ -2618,7 +2618,7 @@
                 "open_issues": 48,
                 "owner": "fastapi",
                 "repo": "fastapi",
-                "stars": 105063,
+                "stars": 104979,
                 "topics": [
                   "api",
                   "async",
@@ -2661,7 +2661,7 @@
                 "open_issues": 15,
                 "owner": "zhanymkanov",
                 "repo": "fastapi-best-practices",
-                "stars": 18353,
+                "stars": 18354,
                 "topics": [
                   "best-practices",
                   "fastapi"
@@ -2942,7 +2942,7 @@
                 "open_issues": 11,
                 "owner": "fastapi",
                 "repo": "full-stack-fastapi-template",
-                "stars": 46348,
+                "stars": 46351,
                 "topics": [
                   "docker",
                   "docker-compose",
@@ -3092,7 +3092,7 @@
                 "open_issues": 9,
                 "owner": "vargasjona",
                 "repo": "fastapi-alembic-sqlmodel-async",
-                "stars": 1266,
+                "stars": 1265,
                 "topics": [
                   "alembic",
                   "asyncio",
@@ -3285,7 +3285,7 @@
                 "open_issues": 5,
                 "owner": "leosussan",
                 "repo": "fastapi-gino-arq-uvicorn",
-                "stars": 549,
+                "stars": 548,
                 "topics": [
                   "api",
                   "arq",
@@ -3419,7 +3419,7 @@
                 "open_issues": 0,
                 "owner": "mirzadelic",
                 "repo": "fastapi-starter-project",
-                "stars": 210,
+                "stars": 209,
                 "topics": [
                   "alembic",
                   "docker",
@@ -3584,7 +3584,7 @@
                 "open_issues": 3,
                 "owner": "tiangolo",
                 "repo": "uvicorn-gunicorn-fastapi-docker",
-                "stars": 2915,
+                "stars": 2913,
                 "topics": [
                   "asgi",
                   "async",
@@ -3725,11 +3725,11 @@
                 "id": 593558875,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T21:58:39Z",
+                "last_commit": "2026-11-28T18:21:07Z",
                 "open_issues": 129,
                 "owner": "polarsource",
                 "repo": "polar",
-                "stars": 10519,
+                "stars": 10517,
                 "topics": [
                   "digital-products",
                   "fastapi",
@@ -3765,7 +3765,7 @@
                 "open_issues": 0,
                 "owner": "Netflix",
                 "repo": "dispatch",
-                "stars": 6480,
+                "stars": 6478,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:05.072Z"
@@ -3896,8 +3896,8 @@
                 "id": 173628650,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:19:25Z",
-                "open_issues": 92,
+                "last_commit": "2026-11-28T18:11:11Z",
+                "open_issues": 96,
                 "owner": "bitcart",
                 "repo": "bitcart",
                 "stars": 1013,
@@ -3932,7 +3932,7 @@
               "description": "Minimal example utilizing FastAPI and Celery with RabbitMQ for task queue, Redis for Celery backend, and Flower for monitoring the Celery tasks.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Minimal example utilizing fastapi and celery with RabbitMQ for task queue, Redis for celery backend and flower for monitoring the celery tasks.",
                 "homepage": null,
                 "id": 180937561,
@@ -4302,7 +4302,7 @@
                 "open_issues": 1,
                 "owner": "anthonycorletti",
                 "repo": "astrobase",
-                "stars": 153,
+                "stars": 152,
                 "topics": [
                   "astrobase",
                   "aws",
@@ -4553,7 +4553,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:47:20.660Z",
+    "last_updated": "2026-11-28T21:48:16.768Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to FastAPI",
@@ -4565,7 +4565,7 @@
       "open_issues": 47,
       "owner": "mjhea0",
       "repo": "awesome-fastapi",
-      "stars": 11798,
+      "stars": 11795,
       "topics": [
         "awesome",
         "awesome-list",
